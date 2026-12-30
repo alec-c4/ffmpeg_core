@@ -32,7 +32,7 @@ Modern Ruby wrapper for FFmpeg with clean API and proper error handling.
 
 ## Requirements
 
-- Ruby 3.3+
+- Ruby 3.4+
 - FFmpeg installed (`brew install ffmpeg` on macOS)
 
 ## Installation
