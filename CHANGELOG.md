@@ -7,9 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-30
+
 ### Changed
 
 - **Breaking:** minimum supported Ruby version raised from 3.3 to 3.4 (`required_ruby_version` in gemspec, CI matrix). If you are on Ruby 3.3, stay on ffmpeg_core 0.7.x or upgrade Ruby.
+- Development dependencies updated (standard 1.57, simplecov 1.4, lefthook 2.3, irb 1.19)
 
 ## [0.7.0] - 2026-07-15
 
