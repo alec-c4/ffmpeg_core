@@ -10,7 +10,7 @@ gem "rake", "~> 13.4"
 gem "rspec", "~> 3.0"
 
 # Linting
-gem "standard", require: false
+gem "standard", ">= 1.57", require: false
 gem "rubocop-rspec", require: false
 gem "rubocop-performance", require: false
 gem "lefthook", require: false
